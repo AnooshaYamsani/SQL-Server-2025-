@@ -1,0 +1,11 @@
+One of the most exciting features in SQL Server 2025 is Native Vector Search.
+
+🔹 New VECTOR data type to store AI embeddings.
+🔹 Built-in VECTOR_DISTANCE() function for semantic similarity searches.
+🔹 Vector Indexes (DiskANN) for fast AI-powered search.
+🔹 Native support for External AI Models through REST endpoints.
+🔹 AI applications like semantic search, recommendation engines, Retrieval-Augmented Generation (RAG), and intelligent chatbots can now be built directly with SQL Server.
+
+💡 This means developers no longer need a separate vector database for many AI scenarios. Data, AI embeddings, and SQL queries can now work together in a single platform, simplifying architecture while improving security and performance.
+
+The future of SQL isn't just about storing data—it's about understanding data.
